@@ -241,8 +241,11 @@ figure { margin: 0; }
 .certification-badges img {
   display: block;
   width: clamp(62px, 10vw, 82px);
-  height: auto;
+  height: clamp(62px, 10vw, 82px);
+  object-fit: contain;
 }
+/* The PCC image has a wider transparent border than the other badges. */
+.certification-badges a img { transform: scale(1.15); }
 .certification-details { margin-top: 16px; }
 .certification-details p:last-child { margin-bottom: 16px; }
 
