@@ -233,13 +233,22 @@ figure { margin: 0; }
 
 .certifications { margin-top: 24px; }
 .certifications h3 { margin: 0 0 12px; font-size: 20px; font-weight: 400; }
-.certification-badges { display: flex; flex-wrap: wrap; gap: 10px; width: fit-content; }
-.certification-badges img {
-  display: block;
-  width: clamp(62px, 10vw, 82px);
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: contain;
+.profile-credentials {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.profile-credentials img { flex: 0 0 auto; width: 56px; height: auto; }
+.profile-links {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.profile-links a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
 .certification-details { margin-top: 16px; }
