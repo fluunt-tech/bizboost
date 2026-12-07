@@ -71,7 +71,7 @@ nav .nav-contact:hover { color: var(--on-pink); background: var(--pink-hover); }
   position: absolute;
   inset: 0 calc((min(1190px, 100vw - 88px) - 100vw) / 2) 0 49%;
   z-index: -1;
-  background: url("assets/coaching-business.webp") 56% center / cover;
+  background: url("assets/hero-coaching-conversation-poster.webp") 56% center / cover;
 }
 .hero-image video { width: 100%; height: 100%; object-fit: cover; object-position: 56% center; opacity: 0; }
 .hero-image video.is-ready { opacity: 1; }
