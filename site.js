@@ -28,14 +28,3 @@ if (video && toggle) {
     if (event.matches) video.pause();
   });
 }
-
-const thinkingSpace = document.querySelector('.thinking-space');
-if (thinkingSpace && 'IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(([entry]) => {
-    if (entry.isIntersecting) {
-      thinkingSpace.classList.add('is-in-view');
-      observer.disconnect();
-    }
-  }, { threshold: 0.15 });
-  observer.observe(thinkingSpace);
-}
