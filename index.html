@@ -15,7 +15,7 @@
   <meta property="og:image:alt" content="Zwei Personen im Coaching-Gespräch">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BIZ & BOOST – Coaching für Menschen & Unternehmen", "description": "Professionelles Coaching für Karriere, Führungskräfte und Unternehmen. 360° denken, Perspektiven erweitern und wirksam handeln.", "url": "https://360.bizboost.de/", "inLanguage": "de", "publisher": {"@type": "Organization", "name": "BIZ & BOOST", "url": "https://360.bizboost.de/", "logo": "https://360.bizboost.de/assets/logo.png"}}</script>
   <link rel="icon" href="./assets/logo.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css?v=360-perspective">
+  <link rel="stylesheet" href="./styles.css?v=brand-perspective">
   <script src="./site.js?v=redesign" defer></script>
   <script src="./navigation.js" defer></script>
   <script type="module" src="./hero-motion.js"></script>
@@ -26,7 +26,6 @@
     <div class="wrap header-inner">
       <a class="brand" href="./" aria-label="BIZ &amp; BOOST Startseite">
         <img class="brand-logo" src="./assets/logo.png" width="52" height="52" alt="">
-        <span class="brand-label">360° COACHING</span>
       </a>
       <a class="mobile-contact" href="#termin">Kontakt <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Menü öffnen" hidden>
@@ -34,7 +33,9 @@
         <span aria-hidden="true"></span>
         <span aria-hidden="true"></span>
       </button>
-      <nav id="main-navigation" aria-label="Hauptnavigation"><a href="./karriere-coaching/" lang="en-US">Private</a><a href="./business-coaching/" lang="en-US">Corporate</a><a href="https://bizboost.de/" lang="en-US">Funded <span aria-hidden="true">↗</span></a><a href="#profil">Über uns</a><a class="nav-contact" href="#termin">Kontakt <span aria-hidden="true">↗</span></a>
+      <nav id="main-navigation" aria-label="Hauptnavigation">
+        <a href="#angebote">Coaching</a>
+        <a href="#profil">Über uns</a><a class="nav-contact" href="#termin">Kontakt <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -42,13 +43,13 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">BIZ &amp; BOOST · <span lang="en-US">Private · Corporate · Funded</span></p>
+          <p class="eyebrow"><span lang="en-US">Private · Corporate · Funded</span></p>
           <h1>360° denken.<br>Mit einem Coach.</h1>
-          <p><strong>Perspektiven erweitern. Klarheit gewinnen. Wirksam handeln.</strong><br>Professionelles Coaching für Menschen, Führungskräfte und Unternehmen.</p>
+          <p><strong>Mehr Perspektiven. Mehr Klarheit. Mehr Wirkung.</strong><br>Professionelles Coaching für Menschen und Unternehmen.</p>
           <p lang="en-US">Reposition. Rebalance. Multiply your impact.</p>
           <div class="hero-actions">
             <a class="button" href="#angebote">Coaching entdecken <span aria-hidden="true">↗</span></a>
-            <a class="hero-link" href="#termin">Kennenlerngespräch <span aria-hidden="true">↗</span></a>
+            <a class="hero-link" href="#termin">Persönliches Erstgespräch <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="hero-image" aria-hidden="true">
@@ -65,31 +66,34 @@
       </ul>
     </section>
     <section class="wrap modules" id="angebote">
-      <div class="section-head"><p class="eyebrow">Coaching-Angebote</p><h2>Entwicklung auf allen Ebenen</h2></div>
+      <div class="section-head"><p class="eyebrow">Coaching-Angebote</p><h2>Unterschiedliche Anliegen. Eine gemeinsame Haltung.</h2></div>
       <div class="cards">
         <article class="card">
+          <img class="offer-photo" src="./assets/private-perspective.webp" alt="" loading="lazy">
           <p class="eyebrow" lang="en-US">Private</p>
-          <h3>Karriere &amp; Persönlichkeit</h3>
-          <p>Im vertraulichen Coaching klärst du unabhängig von deinem Arbeitgeber, wie du dich intern weiterentwickeln oder beruflich neu positionieren möchtest. Gemeinsam bereitest du mit deinem Coach den nächsten Karriereschritt vor.</p>
+          <h3 lang="en-US">Personal &amp; Career</h3>
+          <p>Die eigene Zukunft bewusst gestalten.</p>
           <a class="text-link" href="./karriere-coaching/">Karriere-Coaching <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card">
+          <img class="offer-photo" src="./assets/corporate-perspective.webp" alt="" loading="lazy">
           <p class="eyebrow" lang="en-US">Corporate</p>
-          <h3>Leadership &amp; Business</h3>
-          <p>BIZ &amp; BOOST unterstützt Unternehmen dabei, Fach- und Führungskräfte gezielt zu entwickeln, sie in neuen Rollen zu stärken und ihre Wirksamkeit in der Organisation zu steigern.</p>
+          <h3 lang="en-US">Leadership &amp; Business</h3>
+          <p>Menschen stärken. Organisationen entwickeln.</p>
           <a class="text-link" href="./business-coaching/">Business Coaching für Unternehmen <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card">
+          <img class="offer-photo" src="./assets/hero-coaching-conversation-poster.webp" alt="" loading="lazy">
           <p class="eyebrow" lang="en">Funded</p>
-          <h3>Beruf &amp; Neuanfang</h3>
-          <p>BIZ &amp; BOOST begleitet <strong>Arbeitsuchende und Einzelgründer</strong> mit AVGS-Förderung dabei, berufliche Ziele zu klären, ihre Positionierung zu schärfen und konkrete nächste Schritte zu entwickeln.</p>
+          <h3 lang="en-US">Career Transition</h3>
+          <p>Neue berufliche Perspektiven mit gefördertem Coaching erschließen.</p>
           <a class="text-link" href="https://bizboost.de/">AVGS Coaching <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </section>
     <section class="approach"><div class="wrap">
-      <h2>Die BIZ &amp; BOOST 360°-Perspektive</h2>
-      <p class="intro">In einer Arbeitswelt, in der KI schnell Antworten liefert, gewinnen die richtigen Fragen an Bedeutung. Ein Coach hilft als menschlicher Denkpartner, Annahmen zu hinterfragen, blinde Flecken zu erkennen und eigene Entscheidungen zu treffen.</p>
+      <h2>Niemand sieht alles. Gemeinsam sehen wir mehr.</h2>
+      <p class="intro">Unsere Erfahrungen, Erwartungen und unser Umfeld prägen, was wir sehen. Ein Coach hilft, Annahmen zu hinterfragen und Zusammenhänge zu erkennen. So entdeckst du neue Blickwinkel und findest Antworten, die zu deiner Situation passen.</p>
       <div class="perspective">
         <div class="perspective-mark" aria-hidden="true">360°</div>
         <ul class="perspective-list">
@@ -99,6 +103,10 @@
         </ul>
       </div>
     </div></section>
+    <section class="wrap modules section-head" aria-labelledby="thinking-partner">
+      <h2 id="thinking-partner">Menschliche Denkpartnerschaft im KI-Zeitalter</h2>
+      <p>Technologie erweitert unsere Möglichkeiten. Coaching erweitert unsere Perspektiven. Wenn Antworten schnell verfügbar sind, kommt es darauf an, die richtigen Fragen zu stellen und bewusst zu entscheiden. Ein Coach schafft dafür einen vertraulichen Denkraum.</p>
+    </section>
     <section class="wrap contact" id="profil" aria-labelledby="profile-title">
       <img class="portrait" src="./assets/peter-krisch.png" alt="Peter Krisch" width="150" height="150" loading="lazy">
       <div>
@@ -112,8 +120,9 @@
       </div>
     </section>
     <section class="contact-panel" id="termin"><div class="wrap">
-      <div><p class="eyebrow">Zeit für ein Gespräch</p><h2>Lernen wir uns kennen</h2><p>Wähle einen Termin für ein kostenfreies, unverbindliches Erstgespräch. In 30 Minuten klären wir dein Anliegen und besprechen, welches Coaching dazu passt.</p></div>
+      <div><p class="eyebrow">Zeit für ein Gespräch</p><h2>Entwicklung beginnt mit einem Gespräch</h2><p>Wähle einen Termin für ein kostenfreies, unverbindliches Erstgespräch. In 30 Minuten klären wir dein Anliegen und besprechen, welches Coaching dazu passt.</p></div>
       <a class="button" href="https://calendly.com/fluunt/chemistry-call">Erstgespräch buchen <span aria-hidden="true">↗</span></a>
+      <a class="text-link company-contact" href="./business-coaching/#termin">Coaching für Ihr Unternehmen anfragen ↗</a>
     </div></section>
     <section class="booking wrap" aria-label="Termin buchen">
       <iframe class="booking-calendar" src="https://calendly.com/fluunt/chemistry-call?embed_domain=360.bizboost.de&amp;embed_type=Inline&amp;hide_event_type_details=1" title="Kennenlerngespräch mit Peter Krisch buchen" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -121,7 +130,7 @@
   </main>
   <footer class="wrap footer">
     <span>©<span data-year></span> BIZ &amp; BOOST · Peter Krisch · München</span>
-    <div><a href="https://fluunt.de/legal/">Impressum &amp; Datenschutz</a></div>
+    <div><a href="https://fluunt.de/legal/">Impressum &amp; Datenschutz</a> · Pexels: <a href="https://www.pexels.com/video/pensive-woman-looking-through-window-7223709/">Private</a>, <a href="https://www.pexels.com/video/video-of-a-man-working-while-thinking-7581227/">Corporate</a></div>
   </footer>
 </body>
 </html>
