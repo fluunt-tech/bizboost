@@ -346,6 +346,7 @@ figure { margin: 0; }
 
 .contact-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .contact-options .card { display: flex; flex-direction: column; align-items: flex-start; background: white; }
+.contact-options .card p { margin-bottom: 16px; }
 .contact-options .button { margin-top: auto; }
 .brand-philosophy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: center; gap: 24px; }
 .brand-philosophy h2 { margin: 0; font-size: clamp(24px, 3vw, 36px); }
