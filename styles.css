@@ -359,3 +359,6 @@ figure { margin: 0; }
 @media (max-width: 760px) {
   .contact-options, .brand-philosophy { grid-template-columns: 1fr; }
 }
+
+[aria-labelledby="faq-title"] > details { margin-top: 0; border-block-end: 0; }
+[aria-labelledby="faq-title"] > details:first-of-type { border-block-start: 0; }
