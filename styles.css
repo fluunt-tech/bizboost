@@ -245,7 +245,7 @@ figure { margin: 0; }
   object-fit: contain;
 }
 /* The PCC image has a wider transparent border than the other badges. */
-.certification-badges img:first-child { transform: scale(1.15); }
+.certification-badges .pcc-badge { transform: scale(1.17); }
 .certification-details { margin-top: 16px; }
 .certification-details p:last-child { margin-bottom: 16px; }
 
