@@ -360,5 +360,6 @@ figure { margin: 0; }
   .contact-options, .brand-philosophy { grid-template-columns: 1fr; }
 }
 
+[aria-labelledby="faq-title"] { border-block-start: 1px solid #ded9ce; }
 [aria-labelledby="faq-title"] > details { margin-top: 0; border-block-end: 0; }
 [aria-labelledby="faq-title"] > details:first-of-type { border-block-start: 0; }
