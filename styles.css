@@ -365,3 +365,18 @@ figure { margin: 0; }
 .faq-band h2 { font-size: clamp(32px, 4vw, 51px); font-weight: 400; line-height: 1.1; letter-spacing: -.045em; margin: 0 0 14px; }
 .faq-band details { margin-top: 0; border-block-end: 0; }
 .faq-band details:first-of-type { border-block-start: 0; }
+
+nav .language-switch {
+  border: 1px solid var(--line);
+  padding: 5px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .menu-ready nav .language-switch {
+    justify-self: start;
+    margin-block: 4px;
+    padding: 8px 12px;
+  }
+}
