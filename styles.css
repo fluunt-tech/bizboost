@@ -165,8 +165,8 @@ figure { margin: 0; }
   .header-inner { flex-wrap: wrap; padding-block: 12px; gap: 8px; }
   nav { width: 100%; flex-wrap: wrap; font-size: 13px; }
   .brand { gap: 9px; }
-  .brand-logo { width: 100px; }
-  .brand-label { padding-left: 9px; font-size: 9px; }
+  .brand-label { padding-left: 9px; font-size: 11px; }
+  .brand-name { display: none; }
   .menu-ready .header-inner { position: relative; flex-wrap: nowrap; padding-block: 0; }
   .menu-ready .mobile-contact {
     display: inline-flex;
@@ -176,8 +176,8 @@ figure { margin: 0; }
     white-space: nowrap;
     color: var(--on-pink);
     background: var(--button-pink);
-    padding-inline: 5px;
-    font-size: 12px;
+    padding-inline: 10px;
+    font-size: 13px;
   }
   .menu-ready .menu-toggle {
     display: grid;
@@ -192,19 +192,21 @@ figure { margin: 0; }
     color: var(--ink);
   }
   .menu-toggle span { display: block; width: 18px; height: 2px; background: currentColor; }
-  .menu-ready nav {
+  .menu-ready .header-inner nav {
     display: none;
     position: absolute;
     top: 100%;
     right: 0;
     width: min(100%, 300px);
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
     padding: 8px 18px;
     background: white;
     border: 1px solid var(--line);
     box-shadow: 0 8px 20px #062d5014;
   }
   .menu-ready .menu-toggle[aria-expanded="true"] + nav { display: grid; gap: 0; }
-  .menu-ready nav a { padding-block: 12px; }
+  .menu-ready .header-inner nav a { padding-block: 12px; }
 }
 
 @media (max-width: 700px) {
@@ -218,7 +220,6 @@ figure { margin: 0; }
 @media (max-width: 360px) {
   :lang(en) .hero h1 { font-size: clamp(29px, 9.5vw, 36px); }
   .brand { gap: 7px; }
-  .brand-logo { width: 88px; }
   .brand-label { padding-left: 7px; }
 }
 
