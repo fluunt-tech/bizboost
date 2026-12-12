@@ -130,7 +130,7 @@ figure { margin: 0; }
 .contact { display: flex; align-items: flex-start; gap: 30px; }
 .contact > img { border-radius: 50%; object-fit: cover; background: #edf5fc; }
 .contact p + p { margin-top: 12px; }
-.footer a, .footer a:hover { text-decoration: none; }
+.footer a[href] { text-decoration: underline; text-underline-offset: .23em; }
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
 .footer nav { display: flex; width: auto; gap: 8px 18px; flex-wrap: wrap; }
 .contact > img { flex: 0 0 auto; }
