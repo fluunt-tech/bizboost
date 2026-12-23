@@ -270,7 +270,6 @@ figure { margin: 0; }
   .program-cards { grid-template-columns: 1fr; }
 }
 .program-contact { margin-top: 18px; }
-.program-card-copy .button span, .program-contact span { font-family: "DejaVu Sans", sans-serif; }
 
 .certificate-badge-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; width: min(100%, 520px); margin-inline: auto; }
 
@@ -398,3 +397,7 @@ nav .language-switch {
 .whitepaper h2 { font-size: clamp(27px, 3.4vw, 40px); }
 .whitepaper p:last-child { margin-bottom: 0; color: var(--muted); line-height: 1.6; }
 .whitepaper .button { max-width: 100%; }
+
+.action-arrow { display: inline-block; flex: none; }
+.action-arrow--forward { rotate: -90deg; }
+.action-arrow--external { rotate: -135deg; }
